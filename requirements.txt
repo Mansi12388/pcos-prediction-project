@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+sqlalchemy
+pymysql
+cryptography
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+requests
+firebase-admin
+python-dotenv
